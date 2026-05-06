@@ -9,6 +9,3 @@ Es una columna en una tabla que hace referencia a la clave primaria (ID) de otra
 2. Evita que se borren datos de forma accidental si hay otras tablas que dependen de ellos.
 
 
-
-# Consultas con sql
-
